@@ -8,9 +8,9 @@ Real aircraft fly in and out over a hand-built miniature of LAX: the terminals, 
 
 ▶ **Live site:** https://tinylax.rkripesh10.workers.dev
 
-<a href="media/tinylax-trailer.mp4"><img src="media/tinylax-preview.gif" alt="Tiny LAX trailer preview" width="100%"></a>
+<a href="media/tinylax-trailer.mp4"><img src="media/tinylax-preview.webp" alt="Tiny LAX trailer preview: diving through the clouds into LAX" width="100%"></a>
 
-🎬 **[Download the full trailer (45 s, 1080p MP4)](media/tinylax-trailer.mp4)**
+🎬 **[Download the full trailer (43 s, 1080p MP4, with music)](media/tinylax-trailer.mp4)**
 
 ---
 
@@ -55,6 +55,7 @@ JavaScript (Canvas 2D) · Cloudflare Workers, Durable Objects and static assets 
 - Live aircraft positions: [adsb.fi](https://adsb.fi) community network (non-commercial use)
 - Flight routes: [adsbdb](https://www.adsbdb.com)
 - Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
+- Trailer music: ["The Weekend"](https://pixabay.com/music/upbeat-the-weekend-117427/) by chill_background, via Pixabay
 
 ---
 
